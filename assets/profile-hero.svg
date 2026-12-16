@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Fioru — Cybersecurity, Blue Team and AI Systems">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050816"/><stop offset=".55" stop-color="#0b1026"/><stop offset="1" stop-color="#160b2e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset=".55" stop-color="#818cf8"/><stop offset="1" stop-color="#e879f9"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#38bdf8" stroke-opacity=".10"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="24" fill="url(#grid)"/>
+  <circle cx="1030" cy="55" r="150" fill="#6366f1" opacity=".18"/>
+  <circle cx="1120" cy="250" r="120" fill="#06b6d4" opacity=".14"/>
+  <g font-family="Segoe UI, Inter, Arial, sans-serif">
+    <text x="70" y="82" fill="#67e8f9" font-size="19" font-weight="700" letter-spacing="5">&gt; WHOAMI</text>
+    <text x="66" y="155" fill="#f8fafc" font-size="76" font-weight="800" letter-spacing="2">FIORU</text>
+    <rect x="70" y="178" width="430" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="70" y="222" fill="#cbd5e1" font-size="25" font-weight="600">Cybersecurity Analyst · Blue Team · AI Systems Developer</text>
+    <text x="70" y="258" fill="#94a3b8" font-size="19">Evidence-first retrieval · resilient security tooling · interactive 3D</text>
+  </g>
+  <g transform="translate(930 82)" fill="none" stroke="url(#accent)" stroke-width="5" stroke-linejoin="round">
+    <path d="M90 0 L165 28 V88 C165 145 132 180 90 198 C48 180 15 145 15 88 V28 Z" fill="#0f172a" fill-opacity=".72"/>
+    <path d="M58 98 L82 122 L126 72" stroke="#67e8f9" stroke-width="9" stroke-linecap="round"/>
+  </g>
+</svg>
