@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-hero.svg" alt="Fioru — Cybersecurity Analyst, Blue Team Specialist and AI Systems Developer" width="100%" />
+<img src="assets/profile-hero.svg" alt="Fioru — AI Systems Developer" width="100%" />
 
 <br />
 
