@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="215" viewBox="0 0 560 215" role="img" aria-label="ASTRALIS — 3D Solar System Live Demo">
+  <defs>
+    <linearGradient id="cbg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#081224"/>
+      <stop offset="100%" stop-color="#0d1f3c"/>
+    </linearGradient>
+    <linearGradient id="bar2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="215" rx="18" fill="url(#cbg2)" stroke="#1e3a5f" stroke-width="1.5"/>
+  <rect x="0" y="0" width="560" height="4" rx="2" fill="url(#bar2)"/>
+
+  <!-- Mini Solar System Art (right) -->
+  <g transform="translate(474, 108)">
+    <circle cx="0" cy="0" r="64" fill="#040a17" stroke="#1e293b"/>
+    <ellipse cx="0" cy="0" rx="52" ry="22" transform="rotate(-22)" fill="none" stroke="#38bdf8" stroke-width="1.4" opacity="0.7"/>
+    <ellipse cx="0" cy="0" rx="34" ry="34" fill="none" stroke="#818cf8" stroke-width="1" stroke-dasharray="3 4" opacity="0.6"/>
+    <circle cx="0" cy="0" r="14" fill="#fbbf24"/>
+    <circle cx="0" cy="0" r="20" fill="#fbbf24" fill-opacity="0.22"/>
+    <circle cx="38" cy="-16" r="5.5" fill="#38bdf8"/>
+    <circle cx="-28" cy="20" r="4.5" fill="#e879f9"/>
+  </g>
+
+  <g font-family="Segoe UI, -apple-system, Inter, Arial, sans-serif">
+    <rect x="24" y="24" width="128" height="24" rx="12" fill="#052e16" fill-opacity="0.85" stroke="#22c55e"/>
+    <circle cx="38" cy="36" r="4" fill="#4ade80"/>
+    <text x="48" y="40" fill="#86efac" font-size="11" font-weight="700" font-family="Consolas, monospace">LIVE 3D DEMO</text>
+
+    <text x="24" y="82" fill="#f8fafc" font-size="26" font-weight="800">ASTRALIS 3D</text>
+    <text x="24" y="106" fill="#94a3b8" font-size="13.5">Interactive Keplerian Solar System simulator.</text>
+    <text x="24" y="126" fill="#cbd5e1" font-size="13">Real NASA/JPL orbital parameters, WebGL shaders,</text>
+    <text x="24" y="144" fill="#cbd5e1" font-size="13">offline PWA support &amp; Playwright E2E tests (IT/EN).</text>
+
+    <rect x="24" y="168" width="76" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="35" y="184" fill="#38bdf8" font-size="11.5" font-family="Consolas, monospace">Three.js</text>
+    <rect x="108" y="168" width="54" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="121" y="184" fill="#38bdf8" font-size="11.5" font-family="Consolas, monospace">Vite</text>
+    <rect x="170" y="168" width="84" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="181" y="184" fill="#93c5fd" font-size="11.5" font-family="Consolas, monospace">NASA/JPL</text>
+    <rect x="262" y="168" width="90" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="272" y="184" fill="#93c5fd" font-size="11.5" font-family="Consolas, monospace">Playwright</text>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="215" viewBox="0 0 560 215" role="img" aria-label="Private R&amp;D Labs — Local-First AI">
+  <defs>
+    <linearGradient id="cbg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b131e"/>
+      <stop offset="100%" stop-color="#0e2229"/>
+    </linearGradient>
+    <linearGradient id="bar4" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="215" rx="18" fill="url(#cbg4)" stroke="#1e3a44" stroke-width="1.5"/>
+  <rect x="0" y="0" width="560" height="4" rx="2" fill="url(#bar4)"/>
+
+  <!-- Mini Terminal Art (right) -->
+  <g transform="translate(415, 28)">
+    <rect x="0" y="0" width="118" height="156" rx="12" fill="#060d14" stroke="#16323d"/>
+    <circle cx="16" cy="16" r="3.5" fill="#fb7185"/>
+    <circle cx="28" cy="16" r="3.5" fill="#fbbf24"/>
+    <circle cx="40" cy="16" r="3.5" fill="#34d399"/>
+    <text x="14" y="46" fill="#2dd4bf" font-size="10.5" font-family="Consolas, monospace">$ verify</text>
+    <text x="14" y="66" fill="#94a3b8" font-size="10" font-family="Consolas, monospace">sha256: ok</text>
+    <text x="14" y="84" fill="#94a3b8" font-size="10" font-family="Consolas, monospace">local:  100%</text>
+    <text x="14" y="102" fill="#94a3b8" font-size="10" font-family="Consolas, monospace">weight: 0.0</text>
+    <rect x="14" y="118" width="90" height="24" rx="6" fill="#042f2e" stroke="#14b8a6" stroke-opacity="0.7"/>
+    <text x="23" y="134" fill="#5eead4" font-size="10" font-family="Consolas, monospace">PRIVATE R&amp;D</text>
+  </g>
+
+  <g font-family="Segoe UI, -apple-system, Inter, Arial, sans-serif">
+    <rect x="24" y="24" width="134" height="24" rx="12" fill="#042f2e" fill-opacity="0.85" stroke="#14b8a6"/>
+    <text x="36" y="40" fill="#5eead4" font-size="11" font-weight="700" font-family="Consolas, monospace">PRIVATE LABS</text>
+
+    <text x="24" y="82" fill="#f8fafc" font-size="26" font-weight="800">Local-First R&amp;D</text>
+    <text x="24" y="106" fill="#94a3b8" font-size="13.5">Personal AI systems &amp; security labs in progress.</text>
+    <text x="24" y="126" fill="#cbd5e1" font-size="13">Offline desktop AI companions (Tauri + Ollama),</text>
+    <text x="24" y="144" fill="#cbd5e1" font-size="13">quant scorecards with SHA-256 chains &amp; blue-team labs.</text>
+
+    <rect x="24" y="168" width="66" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="36" y="184" fill="#2dd4bf" font-size="11.5" font-family="Consolas, monospace">Python</text>
+    <rect x="98" y="168" width="58" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="110" y="184" fill="#2dd4bf" font-size="11.5" font-family="Consolas, monospace">Tauri</text>
+    <rect x="164" y="168" width="66" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="176" y="184" fill="#5eead4" font-size="11.5" font-family="Consolas, monospace">Ollama</text>
+    <rect x="238" y="168" width="64" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="249" y="184" fill="#5eead4" font-size="11.5" font-family="Consolas, monospace">SQLite</text>
+  </g>
+</svg>
