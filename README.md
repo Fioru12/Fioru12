@@ -70,16 +70,6 @@
 
 <img src="https://skillicons.dev/icons?i=python,ts,react,fastapi,nodejs,threejs,postgres,sqlite,docker,tauri,linux,git,githubactions&theme=dark&perline=13" alt="Tech Stack" />
 
-</div>
-
----
-
-## Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Fioru12&bg_color=0b1124&color=cbd5e1&line=818cf8&point=22d3ee&area=true&area_color=6366f1&hide_border=true" alt="Nicolò Fiorucci's contribution activity graph" width="100%" />
-
 <br /><br />
 
 <sub><b>Nicolò Fiorucci</b> · Based in Italy · Building in Italian &amp; English · <i>Built with evidence, not hype.</i></sub>
