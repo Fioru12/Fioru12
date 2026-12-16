@@ -4,19 +4,35 @@
 
 <br />
 
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2600&pause=900&color=67E8F9&center=true&vCenter=true&width=720&lines=Building+systems+that+show+their+evidence.;Local-first+AI%2C+cited+answers%2C+honest+abstention.;Interactive+3D+driven+by+real+data." alt="Building systems that show their evidence" /></a>
+
+<br />
+
 <a href="https://github.com/Fioru12/Ermes"><img src="https://img.shields.io/badge/Flagship-Ermes_Knowledge-6366f1?style=for-the-badge&logo=openai&logoColor=white" alt="Ermes Knowledge" /></a>
 <a href="https://github.com/Fioru12/astralis"><img src="https://img.shields.io/badge/3D-ASTRALIS-0284c7?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Astralis 3D" /></a>
 <a href="https://github.com/Fioru12/MoMo-MorningMonitor-"><img src="https://img.shields.io/badge/Productivity-MoMo-7c3aed?style=for-the-badge&logo=pwa&logoColor=white" alt="MoMo Morning Monitor" /></a>
+<img src="https://komarev.com/ghpvc/?username=Fioru12&style=for-the-badge&color=0b1026&label=PROFILE+VIEWS" alt="Profile views" />
 
-### Building systems that show their evidence.
-
-Security tooling, local-first AI and interactive simulations — designed to be useful, verifiable and private by construction.
+**Security tooling, local-first AI and interactive simulations — designed to be useful, verifiable and private by construction.**
 
 </div>
 
 ---
 
-## Featured work
+## 👋 About
+
+I build software at the intersection of **applied AI**, **systems** and **interactive visualisation**.
+My favourite kind of project answers a hard question honestly: it cites its sources, shows its data, and says *“I don't know”* when the evidence isn't there.
+
+- 🔭 &nbsp;Currently building **Ermes**, an evidence-first RAG library for small teams
+- 🪐 &nbsp;Simulating the Solar System with real Keplerian orbital data in **ASTRALIS**
+- 🌱 &nbsp;Studying cybersecurity in depth — detection, forensics and resilient systems
+- 🧰 &nbsp;Comfortable across Python, TypeScript, Docker, PostgreSQL and Azure
+- 🇮🇹 &nbsp;Based in Italy · building in Italian and English
+
+---
+
+## 🚀 Featured work
 
 <table>
   <tr>
@@ -68,18 +84,28 @@ Security tooling, local-first AI and interactive simulations — designed to be 
 
 ---
 
-## What I work on
+## 🧭 What I work on
 
 | Domain | Focus |
 | :--- | :--- |
-| **Cybersecurity & Blue Team** | Threat detection · forensic triage · HIDS/SIEM · SOAR playbooks · Active Directory audit · GDPR/NIS2 |
 | **AI & Retrieval** | Evidence-first RAG · local-first systems · citations and abstention · FastAPI · Ollama |
 | **Product & Visualisation** | React · TypeScript · Three.js · PWA · dashboards · glassmorphism with a purpose |
 | **Systems & Cloud** | Python · Node.js · PostgreSQL · Docker · Terraform · Azure · Linux · GitHub Actions |
+| **Security — learning in public** | Threat detection · forensic triage · HIDS/SIEM concepts · SOAR playbooks · Active Directory audit · GDPR/NIS2 |
 
 ---
 
-## Activity
+## 🛠️ Toolbox
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,ts,react,fastapi,nodejs,postgres,docker,terraform,azure,linux,git,githubactions&theme=dark&perline=12" alt="Python, TypeScript, React, FastAPI, Node.js, PostgreSQL, Docker, Terraform, Azure, Linux, Git, GitHub Actions" />
+
+</div>
+
+---
+
+## 📈 Activity
 
 <div align="center">
 
@@ -88,6 +114,8 @@ Security tooling, local-first AI and interactive simulations — designed to be 
 <img src="https://github-readme-stats.vercel.app/api?username=Fioru12&show_icons=true&hide_border=true&bg_color=0b1026&title_color=67e8f9&icon_color=818cf8&text_color=cbd5e1&count_private=true" alt="Fioru's GitHub stats" height="165" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fioru12&layout=compact&hide_border=true&bg_color=0b1026&title_color=67e8f9&text_color=cbd5e1" alt="Fioru's most used languages" height="165" />
 
+<img src="https://streak-stats.demolab.com?user=Fioru12&hide_border=true&background=0B1026&ring=818CF8&fire=E879F9&currStreakLabel=67E8F9&sideLabels=CBD5E1&dates=94A3B8" alt="Fioru's contribution streak" />
+
 </div>
 
 ---
@@ -95,5 +123,7 @@ Security tooling, local-first AI and interactive simulations — designed to be 
 <div align="center">
 
 **Grazie per la visita — explore the repositories, and star what you find useful.** ⭐
+
+<sub>Built with evidence, not hype.</sub>
 
 </div>
