@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="215" viewBox="0 0 560 215" role="img" aria-label="Ermes — Evidence-First Local RAG">
   <defs>
+    <clipPath id="clip1"><rect width="560" height="215" rx="18"/></clipPath>
     <linearGradient id="cbg1" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0b1120"/>
       <stop offset="100%" stop-color="#131936"/>
@@ -9,8 +10,11 @@
       <stop offset="100%" stop-color="#22d3ee"/>
     </linearGradient>
   </defs>
-  <rect width="560" height="215" rx="18" fill="url(#cbg1)" stroke="#263252" stroke-width="1.5"/>
-  <rect x="0" y="0" width="560" height="4" rx="2" fill="url(#bar1)"/>
+  <g clip-path="url(#clip1)">
+    <rect width="560" height="215" rx="18" fill="url(#cbg1)"/>
+    <rect x="0" y="0" width="560" height="4" fill="url(#bar1)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="558.5" height="213.5" rx="17.25" fill="none" stroke="#263252" stroke-width="1.5"/>
 
   <!-- Mini RAG Graph Art (right) -->
   <g transform="translate(415, 28)" opacity="0.9">
