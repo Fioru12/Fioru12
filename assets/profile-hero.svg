@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Fioru — AI Systems Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#040714"/><stop offset=".5" stop-color="#0b1026"/><stop offset="1" stop-color="#1b0b33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#e879f9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#6366f1" stop-opacity=".55"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#38bdf8" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="340" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="28" fill="url(#grid)"/>
+  <circle cx="980" cy="150" r="260" fill="url(#glow)"/>
+  <circle cx="110" cy="40" r="2.5" fill="#e0f2fe"/><circle cx="520" cy="52" r="2" fill="#c7d2fe"/>
+  <circle cx="700" cy="285" r="2.5" fill="#f5d0fe"/><circle cx="420" cy="300" r="1.8" fill="#a5f3fc"/>
+  <circle cx="1080" cy="70" r="2" fill="#e0f2fe"/><circle cx="880" cy="300" r="2" fill="#c7d2fe"/>
+  <g fill="none" stroke="url(#accent)" opacity=".8">
+    <ellipse cx="965" cy="165" rx="185" ry="62" transform="rotate(-18 965 165)" stroke-width="2"/>
+    <ellipse cx="965" cy="165" rx="140" ry="140" stroke-width="1.5" stroke-dasharray="4 9" opacity=".55"/>
+  </g>
+  <circle cx="965" cy="165" r="58" fill="#111936" stroke="url(#accent)" stroke-width="3"/>
+  <circle cx="965" cy="165" r="34" fill="none" stroke="#67e8f9" stroke-width="2" opacity=".8"/>
+  <circle cx="965" cy="165" r="10" fill="#67e8f9"/>
+  <circle cx="1118" cy="108" r="9" fill="#e879f9"/><circle cx="838" cy="238" r="7" fill="#22d3ee"/>
+  <g font-family="Segoe UI, Inter, Arial, sans-serif">
+    <rect x="64" y="48" width="210" height="34" rx="17" fill="#0f172a" fill-opacity=".8" stroke="#334155"/>
+    <circle cx="88" cy="65" r="6" fill="#fb7185"/><circle cx="110" cy="65" r="6" fill="#fbbf24"/><circle cx="132" cy="65" r="6" fill="#34d399"/>
+    <text x="152" y="71" fill="#94a3b8" font-size="15" font-family="Consolas, monospace">~/fioru</text>
+    <text x="68" y="128" fill="#67e8f9" font-size="19" font-weight="700" letter-spacing="5" font-family="Consolas, monospace">&gt; WHOAMI</text>
+    <text x="64" y="198" fill="#f8fafc" font-size="82" font-weight="800" letter-spacing="3">FIORU</text>
+    <rect x="68" y="218" width="460" height="6" rx="3" fill="url(#accent)"/>
+    <text x="68" y="262" fill="#e2e8f0" font-size="30" font-weight="700">AI Systems Developer</text>
+    <text x="68" y="298" fill="#94a3b8" font-size="19">Evidence-first AI · interactive 3D · tools that show their work</text>
+  </g>
+</svg>
